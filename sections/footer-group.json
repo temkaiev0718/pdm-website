@@ -1,0 +1,54 @@
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "ce8b0c0a-47db-488d-93b5-3c20ec0b57b7": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Customer Service",
+            "menu": "footer"
+          }
+        },
+        "2a0eb75a-b82d-4d1e-a015-7a897f54ad8a": {
+          "type": "text",
+          "settings": {
+            "heading": "Get in touch",
+            "subtext": "<p><strong>Calling hours:<\/strong><br\/>Mon-Sat 09:00-17:00<br\/>Sun Closed<\/p><p><strong>Appointment hours:<br\/><br\/>Birmingham<br\/><\/strong>Mon-Fri 09:00-16:00<br\/>Weekend Closed<br\/><br\/><strong>Glasgow<\/strong><br\/>Tue-Sat 09:00-16:00<br\/>Sunday Closed<\/p><p><strong>Tel.<\/strong> 0121 661 4336<br\/><strong>E: <\/strong>support@etechmobility.co.uk<\/p>"
+          }
+        },
+        "30913985-0713-4e0e-9c9b-b501bedc32bb": {
+          "type": "text",
+          "settings": {
+            "heading": "Our Location",
+            "subtext": "<p><a href=\"\/pages\/contact-us\" target=\"_blank\" title=\"Contact Us\"><strong>Store locator<\/strong><\/a><\/p><p><strong>Registered Office: <\/strong>Unit 7 Mount Street, Business Park, Birmingham, England, B7 5QU<br\/><br\/>Etech Mobility UK Ltd is registered in England & Wales with company number 14887652<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "ce8b0c0a-47db-488d-93b5-3c20ec0b57b7",
+        "2a0eb75a-b82d-4d1e-a015-7a897f54ad8a",
+        "30913985-0713-4e0e-9c9b-b501bedc32bb"
+      ],
+      "settings": {
+        "color_scheme": "inverse",
+        "newsletter_enable": false,
+        "newsletter_heading": "Subscribe to our emails",
+        "enable_follow_on_shop": true,
+        "show_social": true,
+        "enable_country_selector": true,
+        "enable_language_selector": true,
+        "payment_enable": true,
+        "show_policy": true,
+        "margin_top": 8,
+        "padding_top": 16,
+        "padding_bottom": 16
+      }
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}

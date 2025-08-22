@@ -1,0 +1,191 @@
+{
+  "sections": {
+    "image_banner_AL4a3C": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_QcWMWQ": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Enhance Mobility with Our Extensive Range of Electric Wheelchairs.",
+            "heading_size": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_QcWMWQ"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/gempages_521063529797649637-9340e238-0e7a-49ce-839a-a31a24a0bb10.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "bottom-right",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "background-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "6764ab3c-ecc8-44fb-81e9-88fe9c38adc0": {
+      "type": "rich-text",
+      "blocks": {
+        "text_G88ghf": {
+          "type": "text",
+          "settings": {
+            "text": "<h1><strong>Specialists<\/strong> in Lightweight Electric Wheelchairs & Mobility Scooters<\/h1>"
+          }
+        },
+        "text_qyf7EQ": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Etech Mobility was founded to bridge the gap between <strong>quality<\/strong> and <strong>affordability<\/strong> in the electric wheelchair and mobility scooter market. We specialise in lightweight mobility products to support <strong>independence<\/strong> for journeys near home and across the world. <\/p><p>We believe that Freedom should be affordable for Everyone. <\/p>"
+          }
+        },
+        "template--19978147168605__6764ab3c-ecc8-44fb-81e9-88fe9c38adc0-button-1": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "text_G88ghf",
+        "text_qyf7EQ",
+        "template--19978147168605__6764ab3c-ecc8-44fb-81e9-88fe9c38adc0-button-1"
+      ],
+      "custom_css": [
+        "H1 {font-size: 26px;}"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "background-2",
+        "full_width": true,
+        "padding_top": 44,
+        "padding_bottom": 40
+      }
+    },
+    "featured_collection_FWdWir": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "title": "The Freedom Pro ST – Our Flagship Powerchair",
+        "heading_size": "h2",
+        "description": "<p>More than just Freedom. Choose from 9 different colour options to reflect your personality. <\/p>",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "standard-electric-wheelchairs",
+        "products_to_show": 9,
+        "columns_desktop": 3,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": true,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "7feda689-6fa1-409a-b960-91e4ed4176f1": {
+      "type": "multirow",
+      "blocks": {
+        "template--19978147168605__7feda689-6fa1-409a-b960-91e4ed4176f1-row-1": {
+          "type": "row",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Multi-Terrain_Lightweight_Electric_Wheelchair.png",
+            "caption": "Foldable, compact, and lightweight",
+            "heading": "<a href=\"\/collections\/multi-terrain-electric-wheelchairs\" title=\"Multi-Terrain Electric Wheelchairs\">Multi-Terrain Electric Wheelchairs<\/a>",
+            "text": "<p>Our multi-terrain electric wheelchairs support a weight capacity of up to 160 kg and can easily navigate slopes of around 20 degrees. The large and wide tyres allow the powerchair to overcome gravel, hard sand, short grass and more. Ideal for users that require an electric wheelchair for journeying.<\/p>",
+            "button_label": "MORE INFO",
+            "button_link": "shopify:\/\/collections\/multi-terrain-electric-wheelchairs"
+          }
+        },
+        "7d247dec-d59c-42a1-b59a-7b1ba18087c4": {
+          "type": "row",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Ultra_Lightweight_Electric_Wheelchair_in_Blue.png",
+            "caption": "18 kg, ergonomic, and long range",
+            "heading": "<a href=\"\/collections\/ultra-lightweight-electric-wheelchairs\" title=\"Ultra-Lightweight Electric Wheelchairs\">Ultra-Lightweight Electric Wheelchairs<\/a>",
+            "text": "<p>Our ultra-lightweight powerchairs weigh-in from 18 kg and support a weight capacity of up to 130 kg. With an overall width of as little 22 inches, they can be used both in-doors and outdoors, making them our most versatile wheelchairs yet. <\/p>",
+            "button_label": "MORE INFO",
+            "button_link": "shopify:\/\/collections\/ultra-lightweight-electric-wheelchairs"
+          }
+        },
+        "753cc0ba-2731-4ce6-8044-2d70c8eb9379": {
+          "type": "row",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Lightweight_Mobility_Scooter_Outdoors.png",
+            "caption": "18 kg, foldable, and powerful",
+            "heading": "<a href=\"\/collections\/lightweight-mobility-scooters\" title=\"Lightweight Mobility Scooters\">Lightweight & Foldable Mobility Scooters<\/a>",
+            "text": "<p>Our lightweight mobility scooters offer the advantage of easy folding and lifting into and out of a car boot.   The robust chassis' and powerful motors can support a weight capacity up to 130 kg up slopes of around 20 degrees. <\/p>",
+            "button_label": "MORE INFO",
+            "button_link": "shopify:\/\/collections\/lightweight-mobility-scooters"
+          }
+        }
+      },
+      "block_order": [
+        "template--19978147168605__7feda689-6fa1-409a-b960-91e4ed4176f1-row-1",
+        "7d247dec-d59c-42a1-b59a-7b1ba18087c4",
+        "753cc0ba-2731-4ce6-8044-2d70c8eb9379"
+      ],
+      "settings": {
+        "image_height": "adapt",
+        "desktop_image_width": "medium",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "primary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "background-1",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "1703083021c9beb279": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "contact_form_zaFyd8": {
+      "type": "contact-form",
+      "disabled": true,
+      "name": "t:sections.contact-form.presets.name",
+      "settings": {
+        "heading": "Ask away, freedom is near.",
+        "heading_size": "h1",
+        "color_scheme": "background-2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "image_banner_AL4a3C",
+    "6764ab3c-ecc8-44fb-81e9-88fe9c38adc0",
+    "featured_collection_FWdWir",
+    "7feda689-6fa1-409a-b960-91e4ed4176f1",
+    "1703083021c9beb279",
+    "contact_form_zaFyd8"
+  ]
+}

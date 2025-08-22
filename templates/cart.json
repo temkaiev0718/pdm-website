@@ -1,0 +1,229 @@
+{
+  "sections": {
+    "cart-items": {
+      "type": "main-cart-items",
+      "settings": {
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "cart-footer": {
+      "type": "main-cart-footer",
+      "blocks": {
+        "subtotal": {
+          "type": "subtotal",
+          "settings": {}
+        },
+        "buttons": {
+          "type": "buttons",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "subtotal",
+        "buttons"
+      ],
+      "custom_css": [
+        ".cart__dynamic-checkout-buttons.additional-checkout-buttons {display: none;}"
+      ],
+      "settings": {
+        "color_scheme": "",
+        "padding_top": 20,
+        "padding_bottom": 40
+      }
+    },
+    "rich_text_cepGjA": {
+      "type": "rich-text",
+      "blocks": {
+        "text_bhfWzf": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p><strong>Winter Peak Delivery Notice<br\/><\/strong><br\/>During the peak winter period, courier networks are experiencing delays due to increased demand. Our team is dispatching all orders on time, but delivery times may be slightly longer as this is beyond our control. We advise placing your orders by the 19th of December for delivery in-time for Christmas. Thank you for your understanding and patience.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_bhfWzf"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 0
+      }
+    },
+    "gp_global_section_524217148021670840_KBQEme": {
+      "type": "gp-global-section-524217148021670840",
+      "settings": {
+        "section_preload": "off_lazy_script",
+        "checksum": "",
+        "ggXoLP2kxD5_text": "<p>98% Customers Are Satisfied<\/p>",
+        "gg-XdJ29d6j_text": "Trusted By More Than 10,000 Customers Globally",
+        "ggFMwXpbbLQ_text": "Takes getting used to and now can't live without it",
+        "ggHTCH8DFZ__text": "<p>Initially, navigating the electric wheelchair felt a bit challenging, but it quickly became an indispensable part of my daily life. The comfort and ease it brings are simply life-changing. Trust me, once you adapt, you'll wonder how you ever managed without it.<\/p>",
+        "ggEc12V8dvB_text": "Cindy",
+        "gga-O4x9qNm_text": "<p>Verified Buyer<\/p>",
+        "ggTLCR-ZJ3z_text": "Great value chair and excellent after-care",
+        "gg0I-hdf4Z2_text": "<p>Good company to deal with. Nice, helpful, and knowledgeable people who truly care. Chair is good and have used it quite a bit already. There are a lot of chairs out there that are almost identical but are a lot more expensive. I highly recommend this chair for its unbeatable value.<\/p>",
+        "ggQC5WyWQVq_text": "John",
+        "ggn-NIUI3Hn_text": "<p>Verified Buyer<\/p>",
+        "gghMHfClIW9_text": "Has given me confidence to get out there again",
+        "ggyIXlfcfdr_text": "<p>Making this leap to a motorised wheelchair has given me confidence to get out there again, and carry on living. The increased independence has greatly improved my quality of life. I can now enjoy activities and outings that were once difficult, all thanks to this incredible chair.<\/p>",
+        "ggYrh0ZMlr__text": "Patricia",
+        "ggFDitbVRdR_text": "<p>Verified Buyer<\/p>"
+      }
+    },
+    "cff16f87-1ee3-4885-a7dc-846bc0e93b5a": {
+      "type": "collapsible-content",
+      "blocks": {
+        "template--20154175521117__cff16f87-1ee3-4885-a7dc-846bc0e93b5a-collapsible_row-1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Tracked Delivery",
+            "icon": "truck",
+            "row_content": "<p>We ship to the UK (England, Scotland & Wales) including Offshore (Northern Ireland, Channel Islands, Isle of Man, Scottish Highlands and Islands, Scilly Isles)<\/p><p>Standard 2-3 Days: Free<br\/>Offshore 2-4 Days: £19.99<\/p>",
+            "page": ""
+          }
+        },
+        "template--20154175521117__cff16f87-1ee3-4885-a7dc-846bc0e93b5a-collapsible_row-2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "14-day returns",
+            "icon": "return",
+            "row_content": "<p>Keep the item as new and with its original packaging to request a return within 14-days. <\/p>",
+            "page": ""
+          }
+        },
+        "template--20154175521117__cff16f87-1ee3-4885-a7dc-846bc0e93b5a-collapsible_row-3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "12-month warranty",
+            "icon": "lightning_bolt",
+            "row_content": "<p>12-month warranty which covers all except wearable parts. All parts are stocked in our Birmingham warehouse for swift resolution<\/p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--20154175521117__cff16f87-1ee3-4885-a7dc-846bc0e93b5a-collapsible_row-1",
+        "template--20154175521117__cff16f87-1ee3-4885-a7dc-846bc0e93b5a-collapsible_row-2",
+        "template--20154175521117__cff16f87-1ee3-4885-a7dc-846bc0e93b5a-collapsible_row-3"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "Purchase with peace of mind",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_npqMEa": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_hHLgWD": {
+          "type": "column",
+          "settings": {
+            "title": "Step 1",
+            "text": "<p>Once you have placed your order, and received your <strong>order number<\/strong>, please proceed to the VAT relief declaration form page from the website menu<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_8iJaEg": {
+          "type": "column",
+          "settings": {
+            "title": "Step 2",
+            "text": "<p>Fill in the form accordingly and submit. Once your form has been submitted, your order will be shipped. To prevent delays to your order, please submit the form as soon as you have placed your order. <\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_hHLgWD",
+        "column_8iJaEg"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "How to declare your VAT status",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_Rj9hTF": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_d4fdDX": {
+          "type": "column",
+          "settings": {
+            "title": "Step 1",
+            "text": "<p>Upon placing your order, you will receive a VAT declaration form. Please fill out this form and return to support@etechmobility.co.uk<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_EtnPtt": {
+          "type": "column",
+          "settings": {
+            "title": "Step 2",
+            "text": "<p>Once the form is received, your payment will be refunded the 20% VAT, and your order will be processed and dispatched<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_d4fdDX",
+        "column_EtnPtt"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "How to reclaim VAT refund",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "cart-items",
+    "cart-footer",
+    "rich_text_cepGjA",
+    "gp_global_section_524217148021670840_KBQEme",
+    "cff16f87-1ee3-4885-a7dc-846bc0e93b5a",
+    "multicolumn_npqMEa",
+    "multicolumn_Rj9hTF"
+  ]
+}

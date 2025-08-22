@@ -1,0 +1,76 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "dae63e12-19d6-4bd6-821f-cbd5891fd70e": {
+      "type": "rich-text",
+      "blocks": {
+        "text_Mhf7dL": {
+          "type": "text",
+          "settings": {
+            "text": "<h1>How to get in touch <\/h1>"
+          }
+        },
+        "template--20154175979869__dae63e12-19d6-4bd6-821f-cbd5891fd70e-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Tel.<\/strong> 0121 661 4336<br\/><strong>Email: <\/strong>support@etechmobility.co.uk<\/p><p><strong>Opening hours:<\/strong><br\/>Monday-Friday 10:00-17:00<br\/>Saturday 09:00-17:00<br\/>Sun Closed<\/p><p><strong>Appointment hours:<br\/><\/strong>Monday-Thursday 10:00-17:00<br\/>Friday 10:00-12:00, 15:00-17:00<br\/>Weekend Closed<\/p><p><strong>Warehouse\/showroom address:<br\/><\/strong>Mount Street Business Park, Unit 7, Nechells, Birmingham, B7 5QU<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_Mhf7dL",
+        "template--20154175979869__dae63e12-19d6-4bd6-821f-cbd5891fd70e-text-1"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 20
+      }
+    },
+    "rich_text_bDKkmX": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_grE7Uf": {
+          "type": "heading",
+          "settings": {
+            "heading": "Book a viewing",
+            "heading_size": "h1"
+          }
+        },
+        "text_WGFEYF": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Test-ride our products at our Birmingham headquarters<\/p><p>Please email or call us to request an appointment so that it can be arranged within our opening hours<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_grE7Uf",
+        "text_WGFEYF"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 80
+      }
+    }
+  },
+  "order": [
+    "main",
+    "dae63e12-19d6-4bd6-821f-cbd5891fd70e",
+    "rich_text_bDKkmX"
+  ]
+}

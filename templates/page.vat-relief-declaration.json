@@ -1,0 +1,122 @@
+{
+  "sections": {
+    "multicolumn_c44DKF": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_CqGLnV": {
+          "type": "column",
+          "settings": {
+            "title": "Step 1",
+            "text": "<p>Once you have placed your order, and received your <strong>order number<\/strong>, please proceed to the form below.<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_dhiGey": {
+          "type": "column",
+          "settings": {
+            "title": "Step 2",
+            "text": "<p>Fill in the form accordingly and submit. Once your form has been submitted, your order will be shipped. To avoid delays to your order, please submit the form as soon as possible<\/p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_CqGLnV",
+        "column_dhiGey"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "How to declare your VAT status",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 20
+      }
+    },
+    "rich_text_DLRgkq": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_Y9AAC3": {
+          "type": "heading",
+          "settings": {
+            "heading": "VAT Declaration Form",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Y9AAC3"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "170898016982c8edae": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "rich_text_nAhhkg": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_6CgtAP": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "VAT Declaration Form",
+            "heading_size": "h1"
+          }
+        },
+        "text_Xn3FhP": {
+          "type": "text",
+          "settings": {
+            "text": "<p>If you have a long-term illness or are disabled, you don't have to pay VAT on certain goods and services that you buy in the UK.<\/p><p>All prices listed on our website are exclusive of VAT (i.e with VAT Relief applied). Before we can process a VAT exempt purchase, we require a declaration from every new customer.<\/p><p> If you have any issues submitting the form, please call our support team on 0121 661 4336<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_6CgtAP",
+        "text_Xn3FhP"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 4,
+        "padding_bottom": 20
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "multicolumn_c44DKF",
+    "rich_text_DLRgkq",
+    "170898016982c8edae",
+    "rich_text_nAhhkg",
+    "main"
+  ]
+}

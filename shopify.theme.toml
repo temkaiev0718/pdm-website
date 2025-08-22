@@ -1,0 +1,3 @@
+[environments.dev]
+store = "pdm-website-dev"
+password  = "shptka_420bb3ddb2fbdb9aba6730ecbe4cedb1"

@@ -1,0 +1,224 @@
+{
+  "sections": {
+    "image_banner_AL4a3C": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_QcWMWQ": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Image banner",
+            "heading_size": "h1"
+          }
+        },
+        "text_7NUgiD": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "Give customers details about the banner image(s) or content on the template.",
+            "text_style": "body"
+          }
+        },
+        "buttons_WLt7Gg": {
+          "type": "buttons",
+          "disabled": true,
+          "settings": {
+            "button_label_1": "Button label",
+            "button_link_1": "",
+            "button_style_secondary_1": false,
+            "button_label_2": "Button label",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_QcWMWQ",
+        "text_7NUgiD",
+        "buttons_WLt7Gg"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Etech-mobility-shop.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "large",
+        "desktop_content_position": "middle-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": false
+      }
+    },
+    "6764ab3c-ecc8-44fb-81e9-88fe9c38adc0": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_A7aij7": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Specialists<\/strong> in Lightweight Electric Wheelchairs & Mobility Scooters",
+            "heading_size": "h2"
+          }
+        },
+        "text_qyf7EQ": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Etech Mobility was founded to bridge the gap between <strong>quality<\/strong> and <strong>affordability<\/strong> in the electric wheelchair and mobility scooter market. We specialise in lightweight mobility products to support <strong>independence<\/strong> for journeys near home and across the world. <\/p><p>We believe that Freedom should be affordable for Everyone. <\/p>"
+          }
+        },
+        "template--19978147168605__6764ab3c-ecc8-44fb-81e9-88fe9c38adc0-button-1": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_A7aij7",
+        "text_qyf7EQ",
+        "template--19978147168605__6764ab3c-ecc8-44fb-81e9-88fe9c38adc0-button-1"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "accent-2",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
+    "7feda689-6fa1-409a-b960-91e4ed4176f1": {
+      "type": "multirow",
+      "blocks": {
+        "template--19978147168605__7feda689-6fa1-409a-b960-91e4ed4176f1-row-1": {
+          "type": "row",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/wide-seat-remote-foldable-electric-wheelchair-freedom-elite-af-940826.jpg",
+            "caption": "Foldable, compact, and lightweight",
+            "heading": "<a href=\"\/collections\/multi-terrain-electric-wheelchairs\" title=\"Multi-Terrain Electric Wheelchairs\">Multi-Terrain Electric Wheelchairs<\/a>",
+            "text": "<p>Our multi-terrain electric wheelchairs support a weight capacity of up to 160 kg and can easily navigate slopes of around 20 degrees. The large and wide tyres allow the powerchair to overcome gravel, hard sand, short grass and more. Ideal for users that require an electric wheelchair for journeying.<\/p>",
+            "button_label": "MORE INFO",
+            "button_link": "shopify:\/\/collections\/multi-terrain-electric-wheelchairs"
+          }
+        },
+        "7d247dec-d59c-42a1-b59a-7b1ba18087c4": {
+          "type": "row",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/lightweight-brushless-motor-electric-wheelchair-etech-mobility-litepro-2-605466.jpg",
+            "caption": "18 kg, ergonomic, and long range",
+            "heading": "<a href=\"\/collections\/ultra-lightweight-electric-wheelchairs\" title=\"Ultra-Lightweight Electric Wheelchairs\">Ultra-Lightweight Electric Wheelchairs<\/a>",
+            "text": "<p>Our ultra-lightweight powerchairs weigh-in from 18 kg and support a weight capacity of up to 130 kg. With an overall width of as little 22 inches, they can be used both in-doors and outdoors, making them our most versatile wheelchairs yet. <\/p>",
+            "button_label": "MORE INFO",
+            "button_link": "shopify:\/\/collections\/ultra-lightweight-electric-wheelchairs"
+          }
+        },
+        "753cc0ba-2731-4ce6-8044-2d70c8eb9379": {
+          "type": "row",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Purple_Etech_Mobility_Scooter.jpg",
+            "caption": "18 kg, foldable, and powerful",
+            "heading": "<a href=\"\/collections\/lightweight-mobility-scooters\" title=\"Lightweight Mobility Scooters\">Lightweight & Foldable Mobility Scooters<\/a>",
+            "text": "<p>Our lightweight mobility scooters offer the advantage of easy folding and lifting into and out of a car boot.   The robust chassis' and powerful motors can support a weight capacity up to 130 kg up slopes of around 20 degrees. <\/p>",
+            "button_label": "MORE INFO",
+            "button_link": "shopify:\/\/collections\/lightweight-mobility-scooters"
+          }
+        }
+      },
+      "block_order": [
+        "template--19978147168605__7feda689-6fa1-409a-b960-91e4ed4176f1-row-1",
+        "7d247dec-d59c-42a1-b59a-7b1ba18087c4",
+        "753cc0ba-2731-4ce6-8044-2d70c8eb9379"
+      ],
+      "settings": {
+        "image_height": "adapt",
+        "desktop_image_width": "medium",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "primary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "background-1",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "9f754aeb-4ae4-42a4-84c3-1cfb39d90015": {
+      "type": "collection-list",
+      "blocks": {
+        "template--19978147168605__9f754aeb-4ae4-42a4-84c3-1cfb39d90015-featured_collection-1": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "flagship-electric-wheelchairs-by-etech-mobility"
+          }
+        },
+        "template--19978147168605__9f754aeb-4ae4-42a4-84c3-1cfb39d90015-featured_collection-2": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "automatic-folding-electric-wheelchairs"
+          }
+        },
+        "template--19978147168605__9f754aeb-4ae4-42a4-84c3-1cfb39d90015-featured_collection-3": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "reclining-electric-wheelchairs"
+          }
+        },
+        "faf48110-5d20-4340-b1e1-cfae4cf3b67d": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "wide-seat-electric-wheelchairs"
+          }
+        },
+        "fcc4b9be-f098-43d1-8187-e4ca644b5efc": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "ultra-lightweight-electric-wheelchairs"
+          }
+        }
+      },
+      "block_order": [
+        "template--19978147168605__9f754aeb-4ae4-42a4-84c3-1cfb39d90015-featured_collection-1",
+        "template--19978147168605__9f754aeb-4ae4-42a4-84c3-1cfb39d90015-featured_collection-2",
+        "template--19978147168605__9f754aeb-4ae4-42a4-84c3-1cfb39d90015-featured_collection-3",
+        "faf48110-5d20-4340-b1e1-cfae4cf3b67d",
+        "fcc4b9be-f098-43d1-8187-e4ca644b5efc"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "See our full range of Electric Wheelchairs",
+        "heading_size": "h2",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "color_scheme": "background-1",
+        "show_view_all": false,
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "1703083021c9beb279": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "image_banner_AL4a3C",
+    "6764ab3c-ecc8-44fb-81e9-88fe9c38adc0",
+    "7feda689-6fa1-409a-b960-91e4ed4176f1",
+    "9f754aeb-4ae4-42a4-84c3-1cfb39d90015",
+    "1703083021c9beb279"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "accent-2"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 36,
+        "columns_desktop": 5,
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "enable_filtering": false,
+        "filter_type": "horizontal",
+        "enable_sorting": true,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "gp_global_section_542538566933152627_Mej86g": {
+      "type": "gp-global-section-542538566933152627",
+      "settings": {
+        "section_preload": "off_lazy_script",
+        "checksum": ""
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "product-grid",
+    "gp_global_section_542538566933152627_Mej86g"
+  ]
+}
